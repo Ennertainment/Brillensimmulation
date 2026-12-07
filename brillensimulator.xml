@@ -1,0 +1,492 @@
+<root>
+	<!--###################### SECTION #######################-->
+	<snippets>
+		<instructions>
+			<label>Anleitung</label>
+			<text><![CDATA[Wie funktioniert das menschliche Auge? Und warum brauchen manche Menschen eine Brille? Das alles lässt sich mit dieser Simulation erkunden.]]></text>
+			<label_link><![CDATA[Mehr ...]]></label_link>
+			<long_text><![CDATA[Wie funktioniert das menschliche Auge? Und warum brauchen manche Menschen eine Brille? Das alles lässt sich mit dieser Simulation erkunden.<br><br>Findet heraus, was im Auge vor sich geht, wenn wir in die Nähe (40 cm), die Halbnähe (1,5 m) und die Ferne (500 m) schauen. Ergründet, was im Auge passiert, wenn wir von der Nähe in die Ferne sehen. Und erforscht, was ein kurzsichtiges Auge von einem weitsichtigen Auge unterscheidet und was Alterssichtigkeit erzeugt.<br><br>Im Expertenmodus lassen sich die Länge des Augapfels und die Form der Linse frei einstellen. Außerdem kann man eine Brille zuschalten und die Form der Linse frei wählen.<br><br>Ein Klick auf "Speichern und teilen" erzeugt einen Link, mit dem die Einstellungen mit anderen geteilt werden können. Um den Einbau in Online-Kurse zu erleichtern, wird außerdem ein iFrame-Link erzeugt.]]></long_text>
+		</instructions>
+		
+		<share>
+			<headline>Speichern und Teilen</headline>
+			<text><![CDATA[Mit dieser Funktion kannst du die derzeitigen Einstellungen teilen. Kopiere dazu den oberen Link. Du kannst diese Anwendung auch als iFrame einbinden, um diese beispielsweise bei Moodle zu präsentieren. Kopiere dazu den unteren Link.]]></text>	
+		</share>
+		
+	</snippets>
+	
+		
+	<views>
+		
+		<view>
+			<!--
+				/////////////////////////////
+				/////// NORMALSICHTIG
+				/////////////////////////////
+			-->
+			<title>normalsichtig</title>
+			<text><![CDATA[Ein normalsichtiges Auge hat eine ideale Länge. Seine Brechkraft kann so variiert werden, dass sowohl nahe als auch weit entfernte Objekte auf der Netzhaut scharf abgebildet werden.]]></text>
+			
+			<presets>
+				<preset>
+					<preset_title>Normalsichtig von der Nähe in die Ferne schauen</preset_title>
+					<preset_text><![CDATA[Möchte ein Normalsichtiger von der Nähe in die Ferne schauen, dann stellt sich die Linse flacher ein (2). Diesen Vorgang nennt man Akkomodation. Da das Auge eine ideale Länge hat (1), kann ohne Sehhilfe ein scharfes Abbild auf der Netzhaut erzeugt werden (3).]]></preset_text>
+					<preset_param><![CDATA[status=normalsichtig&mode=normal&distance=far&has_glasses=off&eye=20&lens=0&glasses=25&age=young&last_status=normalsichtig&last_modus=normal&last_distance=near&last_has_glasses=off&last_eye=20&last_lens=40&last_glasses=25&last_age=young]]></preset_param>
+				</preset>
+				
+				<preset>
+					<preset_title>Normalsichtig von der Ferne in die Nähe schauen </preset_title>
+					<preset_text><![CDATA[Möchte ein Normalsichtiger von der Ferne in die Nähe schauen, dann ballt sich die Linse (2). Diesen Vorgang nennt man Akkomodation. Da das Auge eine ideale Länge hat (1), kann ohne Sehhilfe ein scharfes Abbild auf der Netzhaut erzeugt werden (3).]]></preset_text>
+					<preset_param><![CDATA[status=normalsichtig&mode=normal&distance=near&has_glasses=off&eye=20&lens=40&glasses=25&age=young&last_status=normalsichtig&last_modus=normal&last_distance=far&last_has_glasses=off&last_eye=20&last_lens=0&last_glasses=25&last_age=young]]></preset_param>
+				</preset>
+			</presets>
+			
+			
+			
+			
+			<states>
+				
+				<state>
+					<name>normalsichtig_far</name>
+					<description>Description normalsichtig_far</description>
+					<eye>
+						<value>20</value>
+						<msg><![CDATA[Das Auge hat eine normale Form.]]></msg>
+					</eye>
+					<lens>
+						<value>0</value>
+						<msg><![CDATA[Die Linse passt sich an, dabei wandert der Bildpunkt auf die Netzhaut.]]></msg>
+					</lens>
+					<glasses>
+						<needglasses>false</needglasses>
+						<value/>
+						<msg><![CDATA[Die Linse kann die Entfernung ausgleichen, das Bild ist scharf.]]></msg>
+					</glasses>
+					<distance>far</distance>
+					<param>normalsichtig</param>
+					
+				</state>
+				
+				<state>
+					<name>normalsichtig_middle</name>
+					<description>Description normalsichtig_middle</description>
+					<eye>
+						<value>20</value>
+						<msg><![CDATA[Das Auge hat eine normale Form.]]></msg>
+					</eye>
+
+					<lens>
+						<value>20</value>
+						<msg><![CDATA[Die Linse passt sich an, dabei wandert der Bildpunkt auf die Netzhaut.]]></msg>
+					</lens>
+					<glasses>
+						<needglasses>false</needglasses>
+						<value/>
+						<msg><![CDATA[Die Linse kann die Entfernung ausgleichen, das Bild ist scharf.]]></msg>
+					</glasses>
+					<distance>middle</distance>
+					<param>normalsichtig</param>
+					
+				</state>
+				
+				<state>
+					<name>normalsichtig_near</name>
+					<description>Description normalsichtig_near</description>
+					<eye>
+						<value>20</value>
+						<msg><![CDATA[Das Auge hat eine normale Form.]]></msg>
+					</eye>
+					<lens>
+						<value>40</value>
+						<msg><![CDATA[Die Linse passt sich an, dabei wandert der Bildpunkt auf die Netzhaut.]]></msg>
+					</lens>
+					<glasses>
+						<needglasses>false</needglasses>
+						<value/>
+
+						<msg><![CDATA[Die Linse kann die Entfernung ausgleichen, das Bild ist scharf.]]></msg>
+					</glasses>
+					<distance>near</distance>
+					<param>normalsichtig</param>
+					
+				</state>
+			</states>
+		</view>	
+		
+		<view>	
+			<!--
+				/////////////////////////////
+				/////// KURZSICHTIG
+				/////////////////////////////
+			-->
+			<title>kurzsichtig</title>
+			<text><![CDATA[Ein kurzsichtiges Auge ist zu lang. Die Brechkraft des Auges ist zu stark, um die verlängerte Distanz zur Netzhaut auszugleichen. Weit entfernte Objekte werden dadurch nicht auf, sondern vor der Netzhaut scharf abgebildet. Daher können Kurzsichtige weit entfernte Dinge nicht scharf sehen.<br><br>Der Fachbegriff für Kurzsichtigkeit ist Myopie.]]></text>
+			
+			<presets>
+				<preset>
+					<preset_title>Kurzsichtig in die Ferne schauen</preset_title>
+					<preset_text><![CDATA[Ein kurzsichtiges Auge ist zu lang (1). Dadurch liegt der Bildpunkt von weit entfernten Gegenständen vor der Netzhaut. Die Augenlinse ist für einen verlängerten Augapfel zu stark geballt und kann die größere Distanz zur Netzhaut nicht dadurch korrigieren, dass sie flacher wird (2). Dafür wird eine Brille mit einer konkaven Linse, einer sogenannten Zerstreuungslinse, benötigt. Mithilfe der Brillenlinse (3) entsteht das Bild genau auf der Netzhaut – das Bild ist scharf.]]></preset_text>
+					<preset_param><![CDATA[status=kurzsichtig&mode=normal&distance=far&has_glasses=on&eye=30&lens=0&glasses=15&age=young&last_status=normalsichtig&last_modus=normal&last_distance=far&last_has_glasses=off&last_eye=20&last_lens=0&last_glasses=25&last_age=young]]></preset_param></preset>
+				
+				<preset>
+					<preset_title>Kurzsichtig in die Nähe schauen</preset_title>
+					<preset_text><![CDATA[Im Nahbereich kann die Augenlinse den verlängerten Augapfel (1) ausgleichen, indem sie flacher wird, als dies beim Normalsichtigen erforderlich ist (2). Das Bild ist scharf (3). Den Anpassungsvorgang der Linse an die Entfernung nennt man Akkommodation.]]></preset_text>
+					<preset_param><![CDATA[status=kurzsichtig&mode=normal&distance=near&has_glasses=off&eye=30&lens=20&glasses=25&age=young&last_status=normalsichtig&last_modus=normal&last_distance=near&last_has_glasses=off&last_eye=20&last_lens=40&last_glasses=25&last_age=young]]></preset_param>
+				</preset>
+				
+				<preset>
+					<preset_title>Kurzsichtig von der Nähe in die Ferne schauen</preset_title>
+					<preset_text><![CDATA[Möchte ein Kurzsichtiger von der Nähe in die Ferne schauen, dann stellt sich die Linse flacher ein (2). Da das Auge jedoch länger als beim Normalsichtigen ist (1), kann trotzdem kein scharfes Abbild auf der Netzhaut erzeugt werden. Eine Brille (3) mit einer konkaven Linse muss die Brennweite verlängern, damit das Bild auf der Netzhaut scharf abgebildet wird. Kurzsichtige müssen daher z.B. beim Autofahren oder im Kino eine "Fernbrille" tragen. In der Nähe hingegen benötigen leicht Kurzsichtige keine Brille.]]></preset_text>
+					<preset_param><![CDATA[status=kurzsichtig&mode=normal&distance=far&has_glasses=on&eye=30&lens=0&glasses=15&age=young&last_status=kurzsichtig&last_modus=normal&last_distance=near&last_has_glasses=off&last_eye=30&last_lens=20&last_glasses=25&last_age=young]]></preset_param>
+				</preset>
+				
+				<preset>
+					<preset_title>Kurzsichtig von der Ferne in die Nähe schauen</preset_title>
+					<preset_text><![CDATA[Möchte ein Kurzsichtiger von der Ferne in die Nähe schauen, dann ballt sich die Linse (2), um das Bild auf der Netzhaut scharf einzustellen. Bei einem längeren Auge (1) muss sie dies nicht so stark wie bei einem Normalsichtigen tun. Daher können leicht Kurzsichtige die Brille zum Lesen (3) absetzen. Für viele Menschen ist das angenehmer, da das Sehen mit einer weniger geballten Linse den Ziliarmuskel entspannt.]]></preset_text>
+					<preset_param><![CDATA[status=kurzsichtig&mode=normal&distance=near&has_glasses=off&eye=30&lens=20&glasses=25&age=young&last_status=kurzsichtig&last_modus=normal&last_distance=far&last_has_glasses=on&last_eye=30&last_lens=0&last_glasses=15&last_age=young]]></preset_param>
+				</preset>
+				
+				<preset>
+					<preset_title>Kurzsichtig im Halbnahbereich</preset_title>
+					<preset_text><![CDATA[Leicht Kurzsichtige (1) können in einem begrenzten Nahbereich auch ohne Brille scharf sehen (3). Beim verlängerten Auge verschiebt sich der Anpassungsbereich der Linse (2) in die Nähe. Bei -1 Dioptrien Kurzsichtigkeit ist dieser Bereich von ca. 1,5 Meter bis unter 40 cm. Starke Kurzsichtigkeit, bei der auch eine Brille im Nahbereich nötig ist, lässt sich im Expertenmodus simulieren.]]></preset_text>
+					<preset_param><![CDATA[status=kurzsichtig&mode=normal&distance=middle&has_glasses=off&eye=30&lens=0&glasses=25&age=young&last_status=kurzsichtig&last_modus=normal&last_distance=near&last_has_glasses=off&last_eye=30&last_lens=20&last_glasses=25&last_age=young]]></preset_param>
+				</preset>
+			</presets>
+			
+			<states>
+			
+				<state>
+					<name>kurzsichtig_far</name>
+					<description>Description kurzsichtig_far</description>
+					<eye>
+						<value>30</value>
+						<msg><![CDATA[Das Auge ist länger als ein normalsichtiges Auge.]]></msg>
+					</eye>
+					<lens>
+						<value>0</value>
+
+						<msg><![CDATA[Die Linse flacht ab, aber der Bildpunkt erreicht die Netzhaut nicht.]]></msg>
+					</lens>
+					<glasses>
+						<needglasses>true</needglasses>
+						<value>15</value>
+						<msg><![CDATA[Eine konkave Brillenlinse muss unterstützen, das Bild wird scharf.]]></msg>
+					</glasses>
+					<distance>far</distance>
+					<param>kurzsichtig</param>
+					
+				</state>
+				
+				<state>
+					<name>kurzsichtig_middle</name>
+					<description>Description kurzsichtig_middle</description>
+					<eye>
+						<value>30</value>
+						<msg><![CDATA[Das Auge ist länger als ein normalsichtiges Auge.]]></msg>
+					</eye>
+					<lens>
+						<value>0</value>
+
+						<msg><![CDATA[Die Linse ändert die Form und schiebt den Bildpunkt auf die Netzhaut.]]></msg>
+					</lens>
+					<glasses>
+						<needglasses>false</needglasses>
+						<value/>
+						<msg><![CDATA[Die Linse kann die Entfernung ausgleichen.]]></msg>
+					</glasses>
+					<distance>middle</distance>
+					<param>kurzsichtig</param>
+					
+				</state>
+				
+				<state>
+					<name>kurzsichtig_near</name>
+					<description>Description kurzsichtig_near</description>
+					<eye>
+						<value>30</value>
+						<msg><![CDATA[Das Auge ist länger als ein normalsichtiges Auge.]]></msg>
+					</eye>
+					<lens>
+						<value>20</value>
+						<msg><![CDATA[Die Linse ändert die Form und schiebt den Bildpunkt auf die Netzhaut.]]></msg>
+					</lens>
+					<glasses>
+						<needglasses>false</needglasses>
+						<value/>
+						<msg><![CDATA[Die Linse kann die Entfernung ausgleichen.]]></msg>
+					</glasses>
+					<distance>near</distance>
+					<param>kurzsichtig</param>
+					
+				</state>
+			</states>
+
+		</view>
+		
+		<view>	
+			<!--
+				/////////////////////////////
+				/////// WEITSICHTIG
+				/////////////////////////////
+			-->
+			<title>weitsichtig</title>
+			<text><![CDATA[Ein weitsichtiges - korrekt nennt man es übersichtiges - Auge ist zu kurz. Die Brechkraft des Auges ist zu schwach, um die verkürzte Distanz zur Netzhaut auszugleichen. Nahe Objekte werden dadurch nicht auf, sondern hinter der Netzhaut scharf abgebildet. Daher können Weitsichtige nahe Dinge nicht scharf sehen.<br><br>Der Fachbegriff für Übersichtigkeit ist Hyperopie.]]></text>
+			
+			<presets>
+				<preset>
+					<preset_title>Weitsichtig in die Nähe schauen</preset_title>
+					<preset_text><![CDATA[Das übersichtige Auge ist zu kurz (1). Dadurch liegt der Bildpunkt von nahen Gegenständen hinter der Netzhaut. Die Brechkraft des Auges ist zu schwach, die Augenlinse kann sich nicht stark genug ballen (2). Deshalb wird eine Brille mit einer konvexen Linse, einer sogenannten Sammellinse, benötigt. Mithilfe der Brillenlinse (3) entsteht das Bild genau auf der Netzhaut – das Bild ist scharf.]]></preset_text>
+					<preset_param><![CDATA[status=weitsichtig&mode=normal&distance=near&has_glasses=off&eye=10&lens=40&glasses=35&age=young&last_status=normalsichtig&last_modus=normal&last_distance=near&last_has_glasses=off&last_eye=20&last_lens=40&last_glasses=25&last_age=young]]></preset_param>
+				</preset>
+				
+				<preset>
+					<preset_title>Weitsichtig in die Ferne schauen</preset_title>
+					<preset_text><![CDATA[Im Fernbereich kann die Augenlinse den verkürzten Augapfel (1) ausgleichen, indem sie sich ballt (2). Das Bild ist scharf (3). Den Anpassungsvorgang der Linse an die Entfernung nennt man Akkommodation. Im Gegensatz zum Normalsichtigen muss sich die Linse für die Fernsicht ballen. Manche Menschen empfinden diese dauerhafte Linsenanpassung als sehr anstrengend. Ihnen erleichtert dann die Brille auch das Sehen die Ferne.]]></preset_text>
+					<preset_param><![CDATA[status=weitsichtig&mode=normal&distance=far&has_glasses=on&eye=10&lens=20&glasses=25&age=young&last_status=normalsichtig&last_modus=normal&last_distance=far&last_has_glasses=off&last_eye=20&last_lens=0&last_glasses=25&last_age=young]]></preset_param>
+				</preset>
+				
+				<preset>
+					<preset_title>Weitsichtig von der Nähe in die Ferne schauen</preset_title>
+					<preset_text><![CDATA[Möchte ein Weitsichtiger von der Nähe in die Ferne schauen, dann stellt sich die Linse flacher ein (2), um das Bild auf der Netzhaut scharf einzustellen. Bei einem kürzeren Auge (1) muss sie dies nicht so stark wie bei einem Normalsichtigen tun. Daher müssen leicht Weitsichtige beim Sehen in die Ferne (3), also beim Autofahren oder im Kino, keine Brille tragen.]]></preset_text>
+					<preset_param><![CDATA[status=weitsichtig&mode=normal&distance=far&has_glasses=on&eye=10&lens=20&glasses=15&age=young&last_status=weitsichtig&last_modus=normal&last_distance=near&last_has_glasses=off&last_eye=10&last_lens=40&last_glasses=25&last_age=young]]></preset_param>
+				</preset>
+				
+				<preset>
+					<preset_title>Weitsichtig von der Ferne in die Nähe schauen</preset_title>
+					<preset_text><![CDATA[Möchte ein Weitsichtiger von der Ferne in die Nähe schauen, dann ballt sich die Linse (2). Da das Auge jedoch kürzer als beim Normalsichtigen ist (1), kann trotzdem kein scharfes Abbild auf der Netzhaut erzeugt werden. Eine Brille (3) mit einer konvexen Linse muss die Brennweite verkürzen, damit das Bild auf der Netzhaut scharf abgebildet wird.]]></preset_text>
+					<preset_param><![CDATA[status=weitsichtig&mode=normal&distance=near&has_glasses=on&eye=10&lens=40&glasses=35&age=young&last_status=weitsichtig&last_modus=normal&last_distance=far&last_has_glasses=off&last_eye=10&last_lens=20&last_glasses=25&last_age=young]]></preset_param>
+				</preset>
+				
+				<preset>
+					<preset_title>Weitsichtig im Halbnahbereich</preset_title>
+					<preset_text><![CDATA[Leicht Weitsichtige können in einem begrenzten Halbnahbereich auch ohne Brille scharf sehen (3). Beim verkürzten Auge (1) verschiebt sich der Anpassungsbereich der Linse (2) in die Ferne. Bei +1 Dioptrien Weitsichtigkeit reicht dieser Bereich von Unendlich bis ca. 1,5 Meter. Starke Übersichtigkeit, bei der auch eine Brille im Fernbereich nötig ist, lässt sich im Expertenmodus simulieren.]]></preset_text>
+					<preset_param><![CDATA[status=weitsichtig&mode=normal&distance=middle&has_glasses=off&eye=10&lens=40&glasses=25&age=young&last_status=weitsichtig&last_modus=normal&last_distance=far&last_has_glasses=off&last_eye=10&last_lens=20&last_glasses=25&last_age=young]]></preset_param>
+				</preset>
+			</presets>
+			
+			<states>
+	
+			
+				<state>
+					<name>weitsichtig_far</name>
+					<description>Description weitsichtig_far</description>
+					<eye>
+						<value>10</value>
+						<msg><![CDATA[Das Auge ist kürzer als ein normalsichtiges Auge.]]></msg>
+					</eye>
+					<lens>
+						<value>20</value>
+						<msg><![CDATA[Die Linse ändert die Form und schiebt den Bildpunkt auf die Netzhaut.]]></msg>
+					</lens>
+					<delay2>
+						
+					</delay2>
+					<glasses>
+						<needglasses>false</needglasses>
+						<value/>
+						<msg><![CDATA[Die Linse kann die Entfernung ausgleichen.]]></msg>
+					</glasses>
+					<distance>far</distance>
+					<param>weitsichtig</param>
+					
+				</state>
+				
+				<state>
+					<name>weitsichtig_middle</name>
+					<description>Description weitsichtig_middle</description>
+					<eye>
+						<value>10</value>
+						<msg><![CDATA[Das Auge ist kürzer als ein normalsichtiges Auge.]]></msg>
+					</eye>
+
+					<lens>
+						<value>40</value>
+						<msg><![CDATA[Die Linse ändert die Form und schiebt den Bildpunkt auf die Netzhaut.]]></msg>
+					</lens>
+
+					<glasses>
+						<needglasses>false</needglasses>
+						<value/>
+						<msg><![CDATA[Die Linse kann die Entfernung ausgleichen.]]></msg>
+					</glasses>
+					<distance>middle</distance>
+					<param>weitsichtig</param>
+					
+				</state>
+				
+				<state>	
+					<name>weitsichtig_near</name>
+					<description>Description weitsichtig_near</description>
+					<eye>
+						<value>10</value>
+						<msg><![CDATA[Das Auge ist kürzer als ein normalsichtiges Auge.]]></msg>
+					</eye>
+
+					<lens>
+						<value>40</value>
+						<msg><![CDATA[Die Linse ballt sich, aber der Bildpunkt erreicht die Netzhaut nicht.]]></msg>
+					</lens>
+
+					<glasses>
+						<needglasses>true</needglasses>
+						<value>35</value>
+
+						<msg><![CDATA[Eine konvexe Brillenlinse muss unterstützen, das Bild wird scharf.]]></msg>
+					</glasses>
+					<distance>near</distance>
+					<param>weitsichtig</param>
+					
+				</state>
+			</states>
+
+		</view>
+		
+		<view>	
+			<!--
+				/////////////////////////////
+				/////// ALTERSSICHTIG
+				/////////////////////////////
+			-->
+			<title>alterssichtig</title>
+			<text><![CDATA[Die Alterssichtigkeit entsteht durch einen natürlichen Alterungsprozess der Augenlinse. Deren Elastizität nimmt mit dem Alter ab. Die Linse kann sich dann nicht mehr genügend stark ballen, um nahe Gegenstände scharf abzubilden. Jeder Mensch ist ungefähr ab dem 40. Lebensjahr davon betroffen. Mit höherem Lebensalter schränkt sich die Akkommodationsfähigkeit immer stärker ein. Diese Entwicklung endet ungefährt mit dem 65. Lebensjahr.<br><br>Der Fachbegriff für Alterssichtigkeit ist Presbyopie.]]></text>
+			
+			<presets>
+				<preset>
+					<preset_title>Alterssichtig in die Nähe schauen</preset_title>
+					<preset_text><![CDATA[Im Nahbereich versucht die Linse eines alterssichtigen Auges (1), sich zu ballen (2), was ihr aber wegen ihrer geringeren Elastizität nicht ausreichend gelingt. Deshalb wird eine Brille mit einer konvexen Linse, einer sogenannten Sammellinse, benötigt. Mithilfe der Brillenlinse (3) entsteht das Bild genau auf der Netzhaut – das Bild ist scharf. Im Gegensatz zur angeborenen Weitsichtigkeit mit zu kurzem Auge ist bei der Altersweitsichtigkeit die Adaptionsfähigkeit der Linse beeinträchtigt.]]></preset_text>
+					<preset_param><![CDATA[status=alterssichtig&mode=normal&distance=near&has_glasses=on&eye=20&lens=10&glasses=40&age=old&last_status=alterssichtig&last_modus=normal&last_distance=far&last_has_glasses=off&last_eye=20&last_lens=0&last_glasses=25&last_age=old]]></preset_param>
+				</preset>
+				
+				<preset>
+					<preset_title>Alterssichtig in die Ferne schauen</preset_title>
+					<preset_text><![CDATA[Im Fernbereich entspannt sich (2) die Linse eines Auges (1) mit Alterssichtigkeit genau so wie beim Normalsichtigen, der in die Ferne schaut. Das Bild ist scharf (3). Da die Adaptionsfähigkeit der Linse eingeschränkt ist, ist es für Alterssichtige nötig, die Nah-Brille abzusetzen. Dies lässt sich im Expertenmodus nachvollziehen.]]></preset_text>
+					<preset_param><![CDATA[status=alterssichtig&mode=normal&distance=far&has_glasses=off&eye=20&lens=0&glasses=25&age=old&last_status=alterssichtig&last_modus=normal&last_distance=near&last_has_glasses=off&last_eye=20&last_lens=10&last_glasses=25&last_age=old]]></preset_param>
+				</preset>
+				
+			</presets>
+			
+			
+			<states>
+	
+			
+				<state>
+					<name>alterssichtig_far</name>
+					<description>Description alterssichtig_far</description>
+					<eye>
+						<value>20</value>
+						<msg><![CDATA[Die Augenlänge in diesem Beispiel entspricht dem normalsichtigen Auge.]]></msg>
+					</eye>
+
+					<lens>
+						<value>0</value>
+
+						<msg><![CDATA[Die Linse wird gestreckt, der Bildpunkt verschiebt sich auf die Netzhaut.]]></msg>
+					</lens>
+
+					<glasses>
+						<needglasses>false</needglasses>
+						<value/>
+						<msg><![CDATA[Die Linse kann die Entfernung ausgleichen.]]></msg>
+					</glasses>
+					<distance>far</distance>
+					<param>alterssichtig</param>
+					
+				</state>
+				
+				<state>
+					<name>alterssichtig_middle</name>
+					<description>Description alterssichtig_middle</description>
+					<eye>
+						<value>20</value>
+						<msg><![CDATA[Die Augenlänge in diesem Beispiel entspricht dem normalsichtigen Auge.]]></msg>
+					</eye>
+
+					<lens>
+						<value>10</value>
+
+						<msg><![CDATA[Die Linse ballt sich, der Bildpunkt erreicht die Netzhaut aber nicht.]]></msg>
+					</lens>
+
+					<glasses>
+						<needglasses>true</needglasses>
+						<value>30</value>
+						<msg><![CDATA[Eine konvexe Brillenlinse unterstützt die Augenlinse, das Bild wird scharf.]]></msg>
+					</glasses>
+					<distance>middle</distance>
+					<param>alterssichtig</param>
+					
+				</state>
+				
+				<state>	
+					<name>alterssichtig_near</name>
+					<description>Description alterssichtig_near</description>
+					<eye>
+						<value>20</value>
+						<msg><![CDATA[Die Augenlänge in diesem Beispiel entspricht dem normalsichtigen Auge.]]></msg>
+					</eye>
+
+					<lens>
+						<value>10</value>
+						<msg><![CDATA[Die Linse kann sich kaum ballen, daher liegt der Bildpunkt hinter der Netzhaut.]]></msg>
+					</lens>
+
+					<glasses>
+						<needglasses>true</needglasses>
+						<value>40</value>
+						<msg><![CDATA[Eine konvexe Brillenlinse unterstützt die Augenlinse, das Bild wird scharf.]]></msg>
+					</glasses>
+					<distance>near</distance>
+					<param>alterssichtig</param>
+					
+				</state>
+			</states>
+
+		</view>
+	</views>
+	
+	
+	<credits>
+		<![CDATA[
+
+		<h3>Konzeption</h3>
+		<p>Tilman Bischoff, Sabine Frischmuth und mach parat</p>
+
+		<h3>Textautoren</h3>
+		<p>Sabine Frischmuth, Tilman Bischoff</p>
+
+		<h3>Grafik und Programmierung</h3>
+		<p>mach parat Köln</p>
+		
+		<h3>Fachberatung</h3>
+		<p>Ralph Großart, Ralf Köpke und Andreas Leiße, Höhere Fachschule für Augenoptik Köln</p>
+
+		<h3>Projektsteuerung</h3>
+		<p>Sabine Frischmuth, Tilman Bischoff</p>
+
+		<h3>Projektleitung</h3>
+		<p>Nicolas Duscha</p>
+
+		<h3>Copyright</h3>
+		<p>© Südwestrundfunk 2021<br>Anstalt des öffentlichen Rechts<br>Neckarstraße 230<br>70190 Stuttgart<br><br>Telefon: 0711/929-0<br>E-Mail: info@swr.de<br><br>Umsatzsteuer-Identifikationsnummer: DE 812481116<br>Gesetzlicher Vertreter: Prof. Dr. Kai Gniffke (Intendant)</p>
+
+		<h3>Leitung Planet Schule</h3>
+		<p>Nicolas Duscha<br>www.planet-schule.de<br>planet-schule@swr.de</p>
+
+		<h3>In Zusammenarbeit mit</h3>
+		<p>Der Brillensimulator entstand in Zusammenarbeit mit den Kultusministerien der Länder Baden-Württemberg, Rheinland-Pfalz und Saarland.</p>
+
+		]]>
+	</credits>
+
+	<credits_img>
+		<![CDATA[
+
+		<h3><br>Copyright Bilder</h3>
+		<p>Gemeine Kratzdistel<br>Quelle: imago images / blickwinkel</p>
+		<p>Kuh<br>Quelle: Barbara Wieneke</p>
+		<p>Bergpanorama<br>Quelle: Barbara Wieneke</p>
+		
+		]]>
+	</credits_img>
+	
+</root>
